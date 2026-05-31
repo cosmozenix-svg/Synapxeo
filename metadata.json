@@ -1,0 +1,6 @@
+{
+  "name": "SYNAPXEO",
+  "description": "Premium single-page website for SYNAPXEO, a Minecraft gaming brand featuring video content and community links.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
